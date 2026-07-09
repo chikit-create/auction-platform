@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+
+# env
+.env
+backend/.env
+frontend/.env
+
+# database
+backend/*.db
+backend/*.db-journal
+backend/data/
+
+# uploads (keep the folder, ignore contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
